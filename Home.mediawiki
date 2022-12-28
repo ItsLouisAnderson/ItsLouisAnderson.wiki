@@ -1,0 +1,31 @@
+This is a wiki page about me. If you found this then congratulations!
+
+== Information ==
+=== General information ===
+* Name: Huynh Tuan Dung
+* Age: 22
+* Place of residence: Hanoi, Vietnam
+
+=== Education ===
+* 2016-2019: Ta Quang Buu High School
+* 2019-now: [https://hust.edu.vn Hanoi University of Science and Technology] (HUST)
+
+=== Skills ===
+==== Languages ====
+* Java: ⭐⭐⭐⭐
+* HTML/CSS: ⭐⭐⭐⭐
+* Javascript: ⭐⭐⭐
+* C/C++: ⭐⭐
+* Python: ⭐
+
+==== Frameworks ====
+* Springboot: ⭐⭐⭐
+* NodeJS: ⭐⭐
+* ReactJS: ⭐
+
+== Projects ==
+These are some projects & mini-projects that I participated while I was studying at the university:
+* "Travelling Salesman Problem Visualizer" (Java)
+* "Bike Rental" (Java)
+* "ELearning System" (NodeJS + React)
+* ''...and some other projects''
